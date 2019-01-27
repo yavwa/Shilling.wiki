@@ -26,9 +26,7 @@ Add this at the bottom:
 
 `sudo apt-get install git`
 
-`git clone https://github.com/yavwa/Shillingv2`
-
-`mv Shillingv2 Shilling`
+`git clone https://github.com/yavwa/Shilling`
 
 After a short time, all files should be ready. To confirm, use the **`ls`** command.
 
