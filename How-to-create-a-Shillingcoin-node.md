@@ -74,7 +74,7 @@ The remaining dependencies can be installed with a single command.
 
 `./autogen.sh` 
 
-(incase if doesnt, please run `chmod +x autogen.sh` then redo `./autogen.sh`)
+(if it doesn't, run `chmod +x autogen.sh` then redo `./autogen.sh`)
 
 `./configure`
 
