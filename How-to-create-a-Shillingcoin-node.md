@@ -58,6 +58,11 @@ Next, unpack the BerkeleyDB source and compile.
 
 `cd ../..`
 
+## OR
+sudo add-apt-repository ppa:bitcoin/bitcoin
+sudo apt-get update
+sudo apt-get install libdb4.8-dev libdb4.8++-dev
+
 The remaining dependencies can be installed with a single command.
 
 `sudo apt-get install autoconf libtool pkg-config libboost-all-dev libssl-dev libprotobuf-dev protobuf-compiler libevent-dev libqt4-dev libcanberra-gtk-module`
